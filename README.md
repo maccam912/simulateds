@@ -632,3 +632,4 @@ the result, and continuing the same encounter past midnight do not award it agai
 People shows the last chat/game/dance/meal and today's remaining catch-ups; milestones
 enter both residents' journals. Friendship and these memories survive saving and
 reconnecting, without decaying or growing while a household is away.
+
