@@ -39,7 +39,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          lfs: true
+          lfs: false
+        env:
+          GIT_LFS_SKIP_SMUDGE: '1'
+      - uses: ./.github/actions/cache-lfs
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
